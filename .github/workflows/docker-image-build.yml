@@ -11,5 +11,6 @@ jobs:
     secrets: inherit
     with:
       image-name: shlinkio/shlink-web-client
+      ghcr-image-name: getshlink/shlink-web-client
       version-arg-name: VERSION
       platforms: 'linux/arm64/v8,linux/amd64'
